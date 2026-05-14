@@ -1,0 +1,175 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <forms>
+        TELAGANA STATE ROAD TRANSPORT CORPORTION <br>
+            GENERAL BUS PASS APPLICATION
+            <fieldset>
+        <legend>Application Details</legend>
+        
+        <label> Name*</label>
+        <input type="text" max length="20"> <br>
+        <label>Date of birth*</label>
+        <input type="date">  <br>
+        <label>Age As on:</label>
+        <input type="checkbox">Years(s)
+        <input type="checkbox">Months(s)
+        <input type="checkbox">Days(s) <br>
+        <label>Whatsapp No*</label>
+        <input type=""> <br> 
+        <label>photo*</label>
+        <input type="file"> <br>
+        </fieldset>
+        <label>Father's/Guardian's Name*</label>
+        <input type="text ">
+        <label for="">gender:</label>
+        <input type="radio" name="ge">male
+        <input type="radio" name="ge">female <br>
+        <label>Aadhaar No:</label>
+        <input type=" ">
+        <label>E-mail id*</label>
+        <input type=" ">
+        <legend>RESIDENTAL ADDRESS DETAILS</legend>
+        <label>Applicant's Address*</label>
+        <input type="   ">
+
+        <label>Mandal*</label>
+        <input type=" HyDERABAD">
+        <label>Pincode</label>
+        <input type=" ">
+        <label>District*</label>
+        <input type=" ">
+        <label>Village*</label>
+        <input type=" ">
+        <legend>Pass Type Details</legend>
+        <label>City*</label>
+        <input type="---select---">
+    </forms>
+
+    </body>
+ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>:: TGSRTC BUS PASS ::</title>
+</head>
+<body>
+    <form action="./submission.html" autocomplete="off">
+        <fieldset>
+           <center><img src="https://upload.wikimedia.org/wikipedia/en/7/77/Telangana_State_Road_Transport_Corporation_logo.png" alt="" height="70" width="70"></center>
+            <h1><CENter>TELANGANA STATE ROAD TRANSPORT CORPORATION </CENter></h1>
+            <h1><CENTER>GENERAL BUS PASS APPLICATION</CENTER></h1>
+        </fieldset>
+        <fieldset>
+            <legend>Applicant Details</legend>
+            <label for="Applicant">Name*</label>
+            <input type="text" required name="TGSRTC" id="Applicant" title="Maximum characters 20" minlength="20"> 
+            &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp;<label for="Fathers">Father's / Guardian's Name* </label>
+            <input type="text" required id="Fathers"><br>
+            <label for="DOB"> Date Of Birth* </label>
+            <input type="date"  id="DOB" required>
+            &emsp; &emsp; &emsp; &emsp; &emsp;&emsp; &emsp;&nbsp;<label for="Gender">Gender *</label>
+            <input type="radio"  id="Gender" name="ge" required>Female
+            <input type="radio"  id="Gender" name="ge"required>Male <br>
+            <label for="Age"> Age As On:</label>
+            <input type="checkbox"  id="Age"> Year(s)
+            <input type="checkbox"  id="Age"> Month(s)
+            <input type="checkbox"  id="Age"> Day(s)
+            &emsp; &emsp;&nbsp;&nbsp;<label for="Aadhar">Aadhaar No:</label>
+            <input type="text" id="Aadhar" minlength="12" maxlength="12"><br>
+            <label for="number">Whatsapp No*</label>
+            <input type="tel" id="number" required pattern="[6-9][0-9]+" minlength="10" maxlength="10">
+            &emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;<label for="mail">E-mail Id*</label>
+            <input type="email" id="mail" required pattern="[a-z]+[0-9]+@gmail.com"><br>
+            <label for="photo">Photo*</label>
+            <input type="file" id="photo" required >
+
+        </fieldset>
+        
+        <fieldset>
+            <legend>Resident Address Details</legend>
+            <label for="address">Applicant's Address*</label>
+            <textarea  id="address" required title="(Maximum characters:20)" minlength="20"></textarea>
+            &emsp; &emsp; &emsp;<label for="Dist">District*</label>
+            <select name="" id="Dist" required>
+                <option value="Hyderabad">Hyderabad</option>
+            </select><br>
+            <label for="mandal">Mandal*</label>
+            <select name="" id="mandal" required>
+                <option value="Hyderabad">Hyderabad</option>
+            </select>
+            &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp;&emsp; &emsp; &emsp; &emsp;&nbsp;<label for="village">Village*</label>
+            <select name="" id="village"required>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="JAYADARSHINI">JAYADARSHINI</option>
+            </select><br>
+            <label for="pincode">Pincode*</label>
+            <input type="text" name="" id="pincode" required>
+        </fieldset>
+        <fieldset>
+            <legend>Pass Type Details</legend>
+            <label for="city">City*</label>
+            <select name="" id="City"required>
+                <option value="HYderabad">Hyderabad</option>
+            </select><BR></BR>
+            <label for="passtype">Pass Type*</label>
+            <select name="" id="passtype" required>
+                <option value="--Select--">--Select--</option>
+                <option value="GREATER PASS"> GREATER PASS</option>
+                <option value="GENERAL ORDINARY ROUTE PASS MTLY">GENERAL ORDINARY ROUTE PASS MTLY</option>
+                <option value="GENERAL METRO EXPRESS ROUTE PASS MTLY">GENERAL METRO EXPRESS ROUTE PASS MTLY</option>
+                <option value="ORDINARY PASS">ORDINARY PASS</option>
+                <option value="METRO EXPRESS PASS">METRO EXPRESS PASS</option>
+                <option value="METRO DELUXE PASS">METRO DELUXE PASS</option>
+            </select>
+        </fieldset>
+        <fieldset>
+            <legend>Mode of Payment & Pass collection</legend>
+            <label for="pay">Payment Mode*</label>
+            <select name="" id="pay" required>
+                <option value="Select Payment Mode">Select Payment Mode</option>
+                <option value="Payment at Counter">Payment at Counter</option>
+            </select><br>
+             <label for="pass">Pass Delivery Mode*</label>
+            <select name="" id="pass" required>
+                <option value="Select Pass Delivery Mode">Select Pass Delivery Mode</option>
+                <option value="At Counter">At Counter</option>
+            </select><br>
+             <label for="center">Center at which you want to Collect Pass*</label>
+            <select name="" id="center" required>
+                <option value="--Select--">--Select--</option>
+                <option value="RTC ABIDS--HYD"[06-05-2026]>RTC ABIDS--HYD[06-05-2026]</option>
+                <option value="RTC AFZALGUNJ--HYD"[07-05-2026]>RTC AFZULGANJ--HYD[07-05-2026]</option>
+                <option value="RTC AIRPORT--HYD"[06-05-2026]>RTC AIRPORT--HYD[06-05-2026]</option>
+                <option value="RTC ARAMGHAR--HYD"[07-05-2026]>RTC ARAMGHAR--HYD[07-05-2026]</option>
+                <option value="RTC BALANAGAR--HYD"[06-05-2026]>RTC BALANAGAR--HYD[06-05-2026]</option>
+                <option value="RTC BORABANDA--HYD"[06-05-2026]>RTC BORABANDA--HYD[06-05-2026]</option>
+                <option value="RTC CBS--HYD"[06-05-2026]>RTC CBS--HYD[06-05-2026]</option>
+                <option value="RTC CHARMINAR--HYD"[06-05-2026]>RTC CHARMINAR--HYD[06-05-2026]</option>
+                <option value="RTC DILSUKHNAGAR--HYD"[07-05-2026]>RTC DILSUKHNAGAR--HYD[06-05-2026]</option>
+                <option value="RTC ECIL--HYD"[07-05-2026]>RTC ECIL--HYD[07-05-2026]</option>
+                <option value="RTC FAROOQNAGAR--HYD"[06-05-2026]>RTC FAROOQNAGAR--HYD[06-05-2026]</option>
+                <option value="RTC GHATKESAR--HYD"[06-05-2026]>RTC GHATKESAR--HYD[06-05-2026]</option>
+                <option value="RTC HAYATHNAGAR--HYD"[06-05-2026]>RTC HAYATHNAGAR--HYD[06-05-2026]</option>
+                <option value="RTC IBRAHIMPATNAM--HYD"[07-05-2026]>RTC IBRAHIMPATNAM--HYD[07-05-2026]</option>
+                <option value="RTC JBS--HYD"[07-05-2026]>RTC JBS--HYD[07-05-2026]</option>
+                <option value="RTC KACHIGUDA--HYD"[07-05-2026]>RTC KACHIGUDA--HYD[07-05-2026]</option>
+                <option value="RTC KOTI--HYD"[06-05-2026]>RTC KOTI--HYD[06-05-2026]</option>
+                <option value="RTC KPHB--HYD"[06-05-2026]>RTC KPHB--HYD[06-05-2026]</option>
+                <option value="RTC KUKATAPALLY--HYD"[06-05-2026]>RTC KUKATAPALLY--HYD[06-05-2026]</option>
+                <option value="RTC LAKDKIKAPOOL--HYD"[06-05-2026]>RTC LAKDKIKAPOOL--HYD[06-05-2026]</option>
+                <option value="RTC LB NAGAR--HYD"[06-05-2026]>RTC LB NAGAR--HYD[06-05-2026]</option>
+            </select><br>
+        </fieldset>
+        <center><input type="submit" value="Submit"></center>
+    </form>
+</body>
+</html>
